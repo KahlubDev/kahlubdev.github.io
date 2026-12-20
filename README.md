@@ -296,5 +296,4 @@ a
 discipline  
 not 
 many 
-people.
-can 
+people
