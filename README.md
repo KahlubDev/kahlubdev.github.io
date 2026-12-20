@@ -298,4 +298,3 @@ not
 many 
 people.
 can 
-endure 
