@@ -295,5 +295,4 @@ is
 a
 discipline  
 not 
-many 
-people
+many
