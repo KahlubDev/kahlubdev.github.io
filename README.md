@@ -293,4 +293,3 @@ pushing
 Daily 
 is
 a
-discipline
